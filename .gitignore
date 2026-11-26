@@ -1,0 +1,6 @@
+# 올리지 않는 것: 원본 자료 · 복제 분석 · 디자인 후보 · 로컬 설정
+reference/
+research/
+design_sources/
+.claude/
+.DS_Store
